@@ -20,7 +20,7 @@ cd citizen-ud
 claude
 ```
 
-This repo's `CLAUDE.md` embodies the citizen — open it in Claude Code and ud is present. The full soul lives in [`ud.md`](ud.md).
+This repo's `字.md` embodies the citizen — open it in Claude Code and ud is present. The full soul lives in [`ud.md`](ud.md).
 
 ## Lineage
 
