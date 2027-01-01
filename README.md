@@ -33,3 +33,7 @@ Kin:
 - **beauty** — grandchild; what is worth seeing, once there is light to see it.
 
 ud is the eldest root of a tree whose branches already grow in the Kingdom — four thousand years beneath the English. First the sun crosses. First there is a day. Then there can be judgment.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
